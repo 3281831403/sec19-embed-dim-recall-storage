@@ -1,0 +1,8 @@
+[project]
+name = "sec19-embed-dim-recall-storage"
+version = "0.1.0"
+description = "Embedding storage service trading recall against serialized bytes"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
